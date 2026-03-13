@@ -1,5 +1,5 @@
 # How to run the code
-You need to create **data.csv** by copying the ID from 排程.xlsx into it.
+You need to create "data.csv" containing the filenames for the images to be extracted. If the PDF contains 10 images, you should list 10 corresponding names in data.csv.
 ## Pre-requisites
 - Install dependencies
     ```bash
