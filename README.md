@@ -42,7 +42,7 @@ You need to create **"data.csv"** containing the filenames for the images to be 
    - `A / D`: 調整預覽框的 **寬度**
    - `C`: 確認並完成 (僅在數量與名單相符時允許存檔)
    <p align="center">
-     <img src="./assets/example.png" width="200"/>
+     <img src="./assets/example.png" width="400"/>
    </p>
 
 3. **Optional: Fix filename**
@@ -50,8 +50,3 @@ You need to create **"data.csv"** containing the filenames for the images to be 
     ```bash
     python rename_png.py
     ```
-
-## 技術棧 (Tech Stack)
-- **Image Processing**: OpenCV, Pillow
-- **PDF Processing**: PyMuPDF (fitz)
-- **Data Handling**: NumPy, CSV
